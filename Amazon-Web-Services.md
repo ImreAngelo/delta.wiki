@@ -1,4 +1,3 @@
-# Amazon Web Services
 Nettsiden bruker AWS i production. Endringer som pushes til `main` blir automatisk lastet opp på utviklings serveren. Når disse endringene pushes til `release` blir endringene automatisk lastet opp til en AWS EC2 instans som kjører AWS Linux 2023 med Docker installer.
 
 ## Koble til AWS
