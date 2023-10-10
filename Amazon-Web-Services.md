@@ -10,5 +10,6 @@ Hver microservice er en Docker container. For å lage en ny microservice, oppret
 Production kjører på AWS EC2 med operativsystemet AWS Linux 2023. For å sette opp en lignende server:
 - Lag ny EC2 instans
 - Lag nøkkel for sikker tilkobling og SSH inn i server
-- Installer Docker på server
+- Installer Docker på server:
+  1. https://www.cyberciti.biz/faq/how-to-install-docker-on-amazon-linux-2/
 - Gi server tilgang til ECR
