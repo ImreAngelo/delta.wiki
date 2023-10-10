@@ -13,3 +13,4 @@ Production kjører på AWS EC2 med operativsystemet AWS Linux 2023. For å sette
 - Installer Docker på server:
   1. https://www.cyberciti.biz/faq/how-to-install-docker-on-amazon-linux-2/
 - Gi server tilgang til ECR
+  1. aws ecr get-login-password --region eu-north-1 | docker login --username AWS --password-stdin https://<id>.dkr.ecr.eu-north-1.amazonaws.com 
